@@ -13,6 +13,6 @@
 - method:POST
 - endpoint: /upload
 - parameters:
--- ndl_id
--- photo
+  - ndl_id
+  - photo
 - returns insert result
