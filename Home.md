@@ -12,7 +12,7 @@
 
 ## upload photo url
 
-- method:POST
+- method: POST
 - endpoint: /upload
 - parameters:
   - ndl_id
